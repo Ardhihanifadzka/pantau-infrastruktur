@@ -42,4 +42,4 @@ Aplikasi ini mengangkat tema **SDGs 9: Industri, Inovasi, dan Infrastruktur**.
 | 12 | Isi `data.json` rusak / tidak valid JSON | Ubah isi `data.json` menjadi `{rusak` lalu jalankan `python main.py` | Program menangkap `JSONDecodeError`, tidak *crash*, dan mereset data awal menjadi list kosong `[]` | Berhasil |
 
 ## 5. Link Video Presentasi
-- **Link Video Demo (Google Drive / YouTube):** [Tempelkan Link Video Anda di Sini]
+- **Link Video Demo (Google Drive / YouTube):** [https://youtu.be/vnlMFEkSUCQ]
